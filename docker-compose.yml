@@ -12,4 +12,4 @@ services:
       - inventory_pg:/var/lib/postgresql/data
 
 volumes:
-  inventory_pg
+  inventory_pg: {}

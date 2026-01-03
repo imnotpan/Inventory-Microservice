@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "vncAGz47mi8=",
+  "dgSpecHash": "Ck4XfkFsiiI=",
   "success": true,
   "projectFilePath": "D:\\prog\\Inventory-Microservice-csharp\\Inventory.Domain\\Inventory.Domain.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\imnot\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\imnot\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\imnot\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -8,6 +8,7 @@ D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\In
 D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\Inventory.Application.AssemblyInfoInputs.cache
 D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\Inventory.Application.AssemblyInfo.cs
 D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\Inventory.Application.csproj.CoreCompileInputs.cache
+D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\Inventory.Application.sourcelink.json
 D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\Inventor.1DAC6D85.Up2Date
 D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\Inventory.Application.dll
 D:\prog\Inventory-Microservice-csharp\Inventory.Application\obj\Debug\net10.0\refint\Inventory.Application.dll
